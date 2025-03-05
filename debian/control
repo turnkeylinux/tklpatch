@@ -7,7 +7,7 @@ Build-Depends:
 Standards-Version: 4.0.0
 
 Package: tklpatch
-Architecture: all
+Architecture: any
 Depends:
  genisoimage,
  ${misc:Depends},
